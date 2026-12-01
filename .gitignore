@@ -9,7 +9,8 @@ __pycache__/
 venv/
 env/
 
-skill/
+# 只排除專案根目錄的 skill/（開頭的 / 很重要：沒有它會連 website/frontend/src/app/skill/ 頁面也排除）
+/skill/
 results/
 logs/
 
